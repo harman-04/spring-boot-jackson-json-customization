@@ -6,7 +6,13 @@ By default, Spring Boot uses the Jackson library to convert Java objects into JS
 
 
 ---
+## What is Jackson
+ Jackson is a popular Java library for JSON processing. Spring Boot automatically configures Jackson via the spring-boot-starter-web dependency. This means you don’t need to manually add Jackson unless you need additional modules (e.g., for date/time formatting with jackson-datatype-jsr310).
 
+* Serialization: **Java -> JSON**
+* Deserialization: **JSON -> Java**
+
+---
 ##  Technical Concepts
 
 ### 1. Renaming Properties (`@JsonProperty`)
